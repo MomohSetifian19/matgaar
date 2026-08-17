@@ -1,0 +1,1 @@
+var e=e=>`receipt:${e}`;function t(t){if(!(typeof window>`u`))try{window.sessionStorage.setItem(e(t.orderNumber),JSON.stringify(t))}catch{}}function n(t){if(typeof window>`u`)return null;try{let n=window.sessionStorage.getItem(e(t));return n?JSON.parse(n):null}catch{return null}}export{t as n,n as t};
